@@ -46,10 +46,10 @@ Contact me at ：<a href="mailto:3301085697&#64;qq&#46;com">3301085697&#64;qq&#4
 
 ```text
 🔥 Editors: 
-Opencode Cli             31 mins             ████████████████████████░   97.66 % 
-VS Code                  0 secs              █░░░░░░░░░░░░░░░░░░░░░░░░   02.34 % 
+Codex Vscode             51 mins             ████████████████████████░   97.52 % 
+VS Code                  1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   02.48 % 
 ```
 
 
- Last Updated on 11/12/2026 02:11:36 UTC
+ Last Updated on 12/12/2026 02:00:05 UTC
 <!--END_SECTION:waka-->
