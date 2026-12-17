@@ -38,18 +38,18 @@ Contact me at ：<a href="mailto:3301085697&#64;qq&#46;com">3301085697&#64;qq&#4
 </div>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-393%20hrs%2037%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-393%20hrs%2039%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-7-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-2-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
 ```text
 🔥 Editors: 
-VS Code                  9 mins              █████████████░░░░░░░░░░░░   51.44 % 
-Codex Vscode             9 mins              ████████████░░░░░░░░░░░░░   48.56 % 
+VS Code                  10 mins             ██████████████░░░░░░░░░░░   54.13 % 
+Codex Vscode             9 mins              ███████████░░░░░░░░░░░░░░   45.87 % 
 ```
 
 
- Last Updated on 16/12/2026 19:13:30 UTC
+ Last Updated on 17/12/2026 15:30:41 UTC
 <!--END_SECTION:waka-->
