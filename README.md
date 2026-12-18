@@ -46,10 +46,10 @@ Contact me at ：<a href="mailto:3301085697&#64;qq&#46;com">3301085697&#64;qq&#4
 
 ```text
 🔥 Editors: 
-VS Code                  10 mins             ██████████████░░░░░░░░░░░   54.13 % 
-Codex Vscode             9 mins              ███████████░░░░░░░░░░░░░░   45.87 % 
+VS Code                  2 hrs 50 mins       ████████████████████████░   94.99 % 
+Codex Vscode             9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.01 % 
 ```
 
 
- Last Updated on 17/12/2026 15:30:41 UTC
+ Last Updated on 18/12/2026 15:30:44 UTC
 <!--END_SECTION:waka-->
