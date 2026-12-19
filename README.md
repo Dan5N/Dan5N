@@ -38,7 +38,7 @@ Contact me at ：<a href="mailto:3301085697&#64;qq&#46;com">3301085697&#64;qq&#4
 </div>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-393%20hrs%2039%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-393%20hrs%2040%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-2-blue?style=flat)
 
@@ -46,10 +46,9 @@ Contact me at ：<a href="mailto:3301085697&#64;qq&#46;com">3301085697&#64;qq&#4
 
 ```text
 🔥 Editors: 
-VS Code                  2 hrs 50 mins       ████████████████████████░   94.99 % 
-Codex Vscode             9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.01 % 
+VS Code                  2 hrs 23 mins       █████████████████████████   100.00 % 
 ```
 
 
- Last Updated on 18/12/2026 15:30:44 UTC
+ Last Updated on 19/12/2026 14:49:14 UTC
 <!--END_SECTION:waka-->
